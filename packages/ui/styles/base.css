@@ -1,0 +1,141 @@
+/*
+ * 디자인 시스템 공통 스타일 — 컴포넌트가 쓰는 스크롤바 · 등장 효과 · 필수 표시 · 오류 테두리입니다.
+ * 앱의 globals.css 에서 tokens.css 다음에 불러옵니다.
+ */
+
+/*
+ * 화면 위쪽 고정 영역(띠 + 상단바) 높이 — 목록 틀 · 토스트가 이 값만큼 아래에서 시작합니다.
+ * 상단바가 있는 서비스는 :root 에서 --app-top 을 다시 정합니다.
+ */
+:root {
+  --app-top: 0rem;
+}
+
+/* 모달이 떠 있는 동안 뒤 배경(문서)은 스크롤되지 않습니다 — ModalScrollLock */
+html[data-modal-open] {
+  overflow: hidden;
+}
+
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* 표처럼 가로 스크롤이 필요한 영역에 쓰는 얇은 스크롤바입니다. */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: #9ca3af;
+}
+
+@layer components {
+  /* 등록 도우미 말풍선이 나타날 때 — 아래에서 살짝 올라오며 밝아집니다. */
+  @keyframes bubble-in {
+    0% {
+      opacity: 0;
+      transform: translateY(6px) scale(0.98);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  .bubble-in {
+    animation: bubble-in 220ms cubic-bezier(0.33, 0, 0.2, 1) both;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bubble-in {
+      animation: none;
+    }
+  }
+}
+
+/*
+ * 등록·편집 화면 진입 — 화면 전체가 살짝 떠오르며 나타납니다. (PageEnterTransition)
+ * 바깥은 opacity 만 바꿉니다. transform 을 걸면 안쪽 position:fixed 화면(main)의 기준이 바뀌어 틀어지기 때문입니다.
+ * 움직임은 바로 안쪽 요소에만 주고, 끝나면 transform 이 남지 않게 fill-mode 를 쓰지 않습니다.
+ */
+@keyframes page-enter-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes page-enter-rise {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: none;
+  }
+}
+.page-enter {
+  animation: page-enter-fade 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.page-enter > * {
+  animation: page-enter-rise 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-enter,
+  .page-enter > * {
+    animation: none;
+  }
+}
+
+/*
+ * 필수값 누락 등 오류 표시 — 전 화면 공통 규칙입니다.
+ * 잘못된 입력칸·드롭다운·업로드 영역에 aria-invalid="true" 를 붙이면 테두리가 빨간색이 됩니다.
+ * (공통 컴포넌트는 invalid 속성으로 붙입니다. 레이어 밖 규칙이라 hover·focus 테두리 유틸보다 우선합니다)
+ */
+[aria-invalid='true'] {
+  border-color: var(--color-rose-400);
+  --tw-ring-color: color-mix(in oklab, var(--color-rose-500) 15%, transparent);
+}
+[aria-invalid='true']:focus,
+[aria-invalid='true']:focus-within {
+  border-color: var(--color-rose-500);
+}
+
+/* 필수 표시(*) — 라벨 글자 바로 뒤에 1px 만 띄웁니다.
+   라벨이 flex 이면 부모 gap 만큼 당겨서 어느 화면이든 같은 간격이 되게 합니다. */
+.required-mark {
+  margin-left: 1px;
+}
+.gap-0\.5 > .required-mark {
+  margin-left: calc(1px - 0.125rem);
+}
+.gap-1 > .required-mark {
+  margin-left: calc(1px - 0.25rem);
+}
+.gap-1\.5 > .required-mark,
+.gap-\[6px\] > .required-mark {
+  margin-left: calc(1px - 0.375rem);
+}
+.gap-2 > .required-mark {
+  margin-left: calc(1px - 0.5rem);
+}

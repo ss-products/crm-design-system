@@ -1,0 +1,155 @@
+/*
+ * 디자인 시스템 값 — 색(ink · 상태) · 글자 · 레이어(z-index).
+ * 쓰는 서비스는 globals.css 에서 tailwindcss 다음에 이 파일을 불러옵니다.
+ */
+
+:root {
+  --z-floating: 4000;
+  --z-tooltip: 4100;
+  --z-dialog: 4200;
+  --z-overlay-top: 4300;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /*
+   * 디자인 시스템 중성색(ink) — 차갑고 밝은 회색 스케일입니다.
+   * 500 은 텍스트 금지(2.63:1), 600 부터 컨트롤 경계, 700 부터 텍스트.
+   * 기존 Tailwind gray-* 는 화면을 한 장씩 옮기는 동안 함께 둡니다.
+   */
+  --color-ink-0: #ffffff;
+  --color-ink-25: #fdfdfe;
+  --color-ink-50: #f9f9fb;
+  --color-ink-100: #f6f7f9;
+  --color-ink-200: #f1f3f6;
+  --color-ink-300: #e4e7eb;
+  --color-ink-400: #d5d7dc;
+  --color-ink-500: #9ba1ac;
+  --color-ink-600: #878d99;
+  --color-ink-700: #6c727f;
+  --color-ink-800: #5b626f;
+  --color-ink-900: #40454f;
+  --color-ink-950: #16181d;
+
+  /*
+   * 상태색 — 성공은 메인 블루, 주의·위험은 빨강 하나로, 예정·초안은 초록입니다.
+   */
+  --color-success: #3b82f6;
+  --color-success-soft: #eff6ff;
+  --color-success-text: #1d4ed8;
+  --color-warning: #f43f5e;
+  --color-warning-soft: #fff1f2;
+  --color-warning-text: #be123c;
+  --color-danger: #f43f5e;
+  --color-danger-soft: #ffe4e6;
+  --color-danger-text: #be123c;
+  --color-upcoming: #f59e0b;
+  --color-upcoming-soft: #fffbeb;
+  --color-upcoming-text: #b45309;
+  --font-sans:
+    'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --text-h1-b: 40px;
+  --text-h1-b--line-height: 1.4;
+  --text-h1-b--font-weight: 700;
+  --text-h1-m: 40px;
+  --text-h1-m--line-height: 1.4;
+  --text-h1-m--font-weight: 500;
+  --text-h1-r: 40px;
+  --text-h1-r--line-height: 1.4;
+  --text-h1-r--font-weight: 400;
+
+  --text-h2-b: 36px;
+  --text-h2-b--line-height: 1.4;
+  --text-h2-b--font-weight: 700;
+  --text-h2-m: 36px;
+  --text-h2-m--line-height: 1.4;
+  --text-h2-m--font-weight: 500;
+  --text-h2-r: 36px;
+  --text-h2-r--line-height: 1.4;
+  --text-h2-r--font-weight: 400;
+
+  --text-h3-b: 32px;
+  --text-h3-b--line-height: 1.4;
+  --text-h3-b--font-weight: 700;
+  --text-h3-m: 32px;
+  --text-h3-m--line-height: 1.4;
+  --text-h3-m--font-weight: 500;
+  --text-h3-r: 32px;
+  --text-h3-r--line-height: 1.4;
+  --text-h3-r--font-weight: 400;
+
+  --text-h4-b: 24px;
+  --text-h4-b--line-height: 1.4;
+  --text-h4-b--font-weight: 700;
+  --text-h4-m: 24px;
+  --text-h4-m--line-height: 1.4;
+  --text-h4-m--font-weight: 500;
+  --text-h4-r: 24px;
+  --text-h4-r--line-height: 1.4;
+  --text-h4-r--font-weight: 400;
+
+  --text-h5-b: 20px;
+  --text-h5-b--line-height: 1.4;
+  --text-h5-b--font-weight: 700;
+  --text-h5-m: 20px;
+  --text-h5-m--line-height: 1.4;
+  --text-h5-m--font-weight: 500;
+  --text-h5-r: 20px;
+  --text-h5-r--line-height: 1.4;
+  --text-h5-r--font-weight: 400;
+
+  --text-h6-b: 18px;
+  --text-h6-b--line-height: 1.4;
+  --text-h6-b--font-weight: 700;
+  --text-h6-m: 18px;
+  --text-h6-m--line-height: 1.4;
+  --text-h6-m--font-weight: 500;
+  --text-h6-r: 18px;
+  --text-h6-r--line-height: 1.4;
+  --text-h6-r--font-weight: 400;
+
+  /* --- Body 시리즈 (Line Height 1.5) --- */
+  --text-b1-sb: 18px;
+  --text-b1-sb--line-height: 1.5;
+  --text-b1-sb--font-weight: 600;
+  --text-b1-m: 18px;
+  --text-b1-m--line-height: 1.5;
+  --text-b1-m--font-weight: 500;
+  --text-b1-r: 18px;
+  --text-b1-r--line-height: 1.5;
+  --text-b1-r--font-weight: 400;
+
+  --text-b2-sb: 16px;
+  --text-b2-sb--line-height: 1.5;
+  --text-b2-sb--font-weight: 600;
+  --text-b2-m: 16px;
+  --text-b2-m--line-height: 1.5;
+  --text-b2-m--font-weight: 500;
+  --text-b2-r: 16px;
+  --text-b2-r--line-height: 1.5;
+  --text-b2-r--font-weight: 400;
+
+  --text-b3-sb: 14px;
+  --text-b3-sb--line-height: 1.5;
+  --text-b3-sb--font-weight: 600;
+  --text-b3-m: 14px;
+  --text-b3-m--line-height: 1.5;
+  --text-b3-m--font-weight: 500;
+  --text-b3-r: 14px;
+  --text-b3-r--line-height: 1.5;
+  --text-b3-r--font-weight: 400;
+
+  --text-b4-sb: 12px;
+  --text-b4-sb--line-height: 1.5;
+  --text-b4-sb--font-weight: 600;
+  --text-b4-m: 12px;
+  --text-b4-m--line-height: 1.5;
+  --text-b4-m--font-weight: 500;
+  --text-b4-r: 12px;
+  --text-b4-r--line-height: 1.5;
+  --text-b4-r--font-weight: 400;
+}
