@@ -9,12 +9,10 @@ Next.js · Tailwind CSS v4 서비스가 함께 쓰는 공통 디자인 시스템
 
 ## 서비스에서 쓰기
 
-0. 비공개 패키지라 GitHub Packages 읽기 권한이 필요합니다. 서비스 루트에 `.npmrc` 를 두고, 토큰은 환경변수 `GITHUB_PACKAGES_TOKEN`(classic 토큰, `read:packages`)으로 넣습니다. 배포 서버(Vercel 등)에도 같은 환경변수를 넣습니다.
-
-   ```
-   @ss-products:registry=https://npm.pkg.github.com
-   //npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
-   ```
+0. 비공개 패키지라 GitHub Packages 읽기 권한이 필요합니다(classic 토큰, `read:packages`).
+   - 서비스 루트 `.npmrc` 에는 저장소 주소만 둡니다: `@ss-products:registry=https://npm.pkg.github.com`
+   - 토큰 줄은 사용자 설정 `~/.npmrc` 에 둡니다(pnpm 11 은 프로젝트 `.npmrc` 의 토큰을 읽지 않습니다):
+     `//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}` — 값은 `~/.zshrc` 의 환경변수로 넣습니다.
 
 1. 설치: `pnpm add @ss-products/crm-design-system`
 2. `next.config.ts`
