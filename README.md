@@ -9,12 +9,14 @@ Next.js · Tailwind CSS v4 서비스가 함께 쓰는 공통 디자인 시스템
 
 ## 서비스에서 쓰기
 
-0. 비공개 패키지라 GitHub Packages 읽기 권한이 필요합니다(classic 토큰, `read:packages`).
-   - 서비스 루트 `.npmrc` 에는 저장소 주소만 둡니다: `@ss-products:registry=https://npm.pkg.github.com`
-   - 토큰 줄은 사용자 설정 `~/.npmrc` 에 둡니다(pnpm 11 은 프로젝트 `.npmrc` 의 토큰을 읽지 않습니다):
-     `//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}` — 값은 `~/.zshrc` 의 환경변수로 넣습니다.
+공개 GitHub 저장소에서 버전 태그로 바로 설치합니다. 토큰 · 별도 레지스트리가 필요 없습니다.
 
-1. 설치: `pnpm add @ss-products/crm-design-system`
+1. 설치 (버전은 태그 이름)
+
+   ```bash
+   pnpm add "github:ss-products/crm-design-system#v1.0.0&path:packages/ui"
+   ```
+
 2. `next.config.ts`
 
    ```ts
@@ -36,12 +38,16 @@ Next.js · Tailwind CSS v4 서비스가 함께 쓰는 공통 디자인 시스템
 
 필요한 환경: `next` 16 이상, `react` 19 이상, `tailwindcss` 4 이상.
 
-## 바꾸고 배포하기
+### 새 버전으로 올리기 (쓰는 서비스)
+
+`package.json` 의 `#v1.0.0` 을 새 태그(예: `#v1.1.0`)로 바꾸고 `pnpm install` 합니다.
+
+## 바꾸고 새 버전 내기
 
 1. `packages/ui` 를 고치고 `apps/docs` 문서를 함께 고칩니다.
 2. `pnpm changeset` — 바뀐 내용과 단계(patch: 고침 · minor: 추가 · major: 쓰는 쪽도 고쳐야 하는 변경)를 적습니다.
-3. `pnpm version-packages` → 버전 · CHANGELOG 갱신 후 커밋
-4. `pnpm release` → GitHub Packages 에 배포 (`GITHUB_PACKAGES_TOKEN` 에 `write:packages` 권한 필요)
+3. `pnpm version-packages` → 버전 · CHANGELOG 갱신 후 커밋 · push
+4. `pnpm release` → 버전 태그(`v1.1.0` 등)를 만들어 GitHub 에 올립니다. 쓰는 서비스는 이 태그로 설치합니다.
 
 ## 규칙
 

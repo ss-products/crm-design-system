@@ -8,9 +8,6 @@
     "url": "git+https://github.com/ss-products/crm-design-system.git",
     "directory": "packages/ui"
   },
-  "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
-  },
   "sideEffects": [
     "**/*.css"
   ],
@@ -49,5 +46,6 @@
     "react-dom": "19.2.3",
     "tailwindcss": "^4",
     "typescript": "^5"
-  }
+  },
+  "private": true
 }
