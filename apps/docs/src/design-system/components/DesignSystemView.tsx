@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { ChevronRight } from 'lucide-react';
-import { Badge } from 'crm-design-system/components/Badge';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
 import {
   DESIGN_SYSTEM_VERSION,
   DOC_GROUPS,

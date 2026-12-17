@@ -1,10 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import { MultiSelect } from 'crm-design-system/components/MultiSelect';
-import { TimeField } from 'crm-design-system/components/TimeField';
-import { DateField } from 'crm-design-system/components/date-picker/DateField';
-import { Calendar } from 'crm-design-system/components/date-picker/Calendar';
+import { MultiSelect } from '@ss-products/crm-design-system/components/MultiSelect';
+import { TimeField } from '@ss-products/crm-design-system/components/TimeField';
+import { DateField } from '@ss-products/crm-design-system/components/date-picker/DateField';
+import { Calendar } from '@ss-products/crm-design-system/components/date-picker/Calendar';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const MANAGER_OPTIONS = [

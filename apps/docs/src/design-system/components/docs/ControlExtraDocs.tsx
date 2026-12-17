@@ -2,18 +2,18 @@
 
 import { useState } from 'react';
 import { TrendingUp } from 'lucide-react';
-import { Badge } from 'crm-design-system/components/Badge';
-import { Button } from 'crm-design-system/components/Button';
-import { DropdownSelect } from 'crm-design-system/components/DropdownSelect';
-import { FilterResetButton } from 'crm-design-system/components/FilterResetButton';
-import { Header } from 'crm-design-system/components/Header';
-import { LoadIcon } from 'crm-design-system/components/LoadIcon';
-import { RadioGroupField } from 'crm-design-system/components/RadioGroupField';
-import { RowMoreMenu } from 'crm-design-system/components/RowMoreMenu';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { DropdownSelect } from '@ss-products/crm-design-system/components/DropdownSelect';
+import { FilterResetButton } from '@ss-products/crm-design-system/components/FilterResetButton';
+import { Header } from '@ss-products/crm-design-system/components/Header';
+import { LoadIcon } from '@ss-products/crm-design-system/components/LoadIcon';
+import { RadioGroupField } from '@ss-products/crm-design-system/components/RadioGroupField';
+import { RowMoreMenu } from '@ss-products/crm-design-system/components/RowMoreMenu';
 import {
   ViewModeSwitch,
   type ViewMode,
-} from 'crm-design-system/components/ViewModeSwitch';
+} from '@ss-products/crm-design-system/components/ViewModeSwitch';
 import {
   DocHeader,
   DocSection,

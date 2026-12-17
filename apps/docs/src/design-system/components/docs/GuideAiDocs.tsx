@@ -1,7 +1,7 @@
 'use client';
 
 import { Lightbulb, Send } from 'lucide-react';
-import { AiIcon } from 'crm-design-system/components/AiIcon';
+import { AiIcon } from '@ss-products/crm-design-system/components/AiIcon';
 import {
   DocHeader,
   DocSection,

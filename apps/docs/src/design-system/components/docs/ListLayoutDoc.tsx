@@ -1,22 +1,22 @@
 'use client';
 
 import { useState } from 'react';
-import { ArrowPagination } from 'crm-design-system/components/ArrowPagination';
-import { Badge } from 'crm-design-system/components/Badge';
-import { BulkSelectionBar } from 'crm-design-system/components/BulkSelectionBar';
-import { Checkbox } from 'crm-design-system/components/Checkbox';
-import { ColumnSortButton } from 'crm-design-system/components/ColumnSortButton';
-import { ListTabsPanel } from 'crm-design-system/components/ListTabsPanel';
-import { RowIconActions } from 'crm-design-system/components/RowIconActions';
-import { Toggle } from 'crm-design-system/components/Toggle';
+import { ArrowPagination } from '@ss-products/crm-design-system/components/ArrowPagination';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
+import { BulkSelectionBar } from '@ss-products/crm-design-system/components/BulkSelectionBar';
+import { Checkbox } from '@ss-products/crm-design-system/components/Checkbox';
+import { ColumnSortButton } from '@ss-products/crm-design-system/components/ColumnSortButton';
+import { ListTabsPanel } from '@ss-products/crm-design-system/components/ListTabsPanel';
+import { RowIconActions } from '@ss-products/crm-design-system/components/RowIconActions';
+import { Toggle } from '@ss-products/crm-design-system/components/Toggle';
 import {
   LIST_HEADER_CELL_CLASS,
   LIST_HEAD_BORDER_CLASS,
   LIST_ROW_BORDER_CLASS,
-} from 'crm-design-system/constants/list-table';
+} from '@ss-products/crm-design-system/constants/list-table';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
-import { TrashTitleBadge } from 'crm-design-system/components/TrashTitleBadge';
-import { TrashTabButton, TrashViewNotice } from 'crm-design-system/components/TrashView';
+import { TrashTitleBadge } from '@ss-products/crm-design-system/components/TrashTitleBadge';
+import { TrashTabButton, TrashViewNotice } from '@ss-products/crm-design-system/components/TrashView';
 
 const ROWS = [
   {

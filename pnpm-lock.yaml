@@ -14,7 +14,7 @@ importers:
 
   apps/docs:
     dependencies:
-      crm-design-system:
+      '@ss-products/crm-design-system':
         specifier: workspace:*
         version: link:../../packages/ui
       lucide-react:

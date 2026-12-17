@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import ConfirmModal from 'crm-design-system/components/ConfirmModal';
-import Modal from 'crm-design-system/components/Modal';
-import { Button } from 'crm-design-system/components/Button';
-import { LoadingSpinner } from 'crm-design-system/components/LoadingSpinner';
-import { Toast } from 'crm-design-system/components/Toast';
-import { WarningBanner } from 'crm-design-system/components/WarningBanner';
+import ConfirmModal from '@ss-products/crm-design-system/components/ConfirmModal';
+import Modal from '@ss-products/crm-design-system/components/Modal';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { LoadingSpinner } from '@ss-products/crm-design-system/components/LoadingSpinner';
+import { Toast } from '@ss-products/crm-design-system/components/Toast';
+import { WarningBanner } from '@ss-products/crm-design-system/components/WarningBanner';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 export function ToastDoc() {

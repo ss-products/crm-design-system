@@ -1,7 +1,7 @@
 'use client';
 
 import { Plus, Trash2 } from 'lucide-react';
-import { Button } from 'crm-design-system/components/Button';
+import { Button } from '@ss-products/crm-design-system/components/Button';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 export function ButtonDoc() {

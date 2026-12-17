@@ -2,13 +2,13 @@
 
 import { useState } from 'react';
 import { Info } from 'lucide-react';
-import { Button } from 'crm-design-system/components/Button';
-import { ContentPanel } from 'crm-design-system/components/ContentPanel';
-import { DetailCard, DetailInfoRow } from 'crm-design-system/components/DetailCard';
-import { HoverTooltip } from 'crm-design-system/components/HoverTooltip';
-import { InfoBanner } from 'crm-design-system/components/InfoBanner';
-import { SaveCompleteModal } from 'crm-design-system/components/SaveCompleteModal';
-import { SavingOverlay } from 'crm-design-system/components/SavingOverlay';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { ContentPanel } from '@ss-products/crm-design-system/components/ContentPanel';
+import { DetailCard, DetailInfoRow } from '@ss-products/crm-design-system/components/DetailCard';
+import { HoverTooltip } from '@ss-products/crm-design-system/components/HoverTooltip';
+import { InfoBanner } from '@ss-products/crm-design-system/components/InfoBanner';
+import { SaveCompleteModal } from '@ss-products/crm-design-system/components/SaveCompleteModal';
+import { SavingOverlay } from '@ss-products/crm-design-system/components/SavingOverlay';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 export function HoverTooltipDoc() {

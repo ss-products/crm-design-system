@@ -1,8 +1,16 @@
 {
-  "name": "crm-design-system",
+  "name": "@ss-products/crm-design-system",
   "version": "1.0.0",
   "description": "공통 디자인 시스템 — 색 · 글자 토큰과 공통 UI 컴포넌트 (Next.js + Tailwind CSS v4)",
   "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ss-products/crm-design-system.git",
+    "directory": "packages/ui"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "sideEffects": [
     "**/*.css"
   ],

@@ -1,19 +1,19 @@
 'use client';
 
 import { useState } from 'react';
-import { BulkActionBar } from 'crm-design-system/components/BulkActionBar';
-import { ColumnFilter } from 'crm-design-system/components/ColumnFilter';
-import { FilterDropdown } from 'crm-design-system/components/FilterDropdown';
+import { BulkActionBar } from '@ss-products/crm-design-system/components/BulkActionBar';
+import { ColumnFilter } from '@ss-products/crm-design-system/components/ColumnFilter';
+import { FilterDropdown } from '@ss-products/crm-design-system/components/FilterDropdown';
 import {
   CopyIcon,
   FloatingActionButton,
   FloatingActionDivider,
   TrashIcon,
-} from 'crm-design-system/components/FloatingActionBar';
-import { ListPaginationFooter } from 'crm-design-system/components/ListPaginationFooter';
-import { PageSizeSelector } from 'crm-design-system/components/PageSizeSelector';
-import { Pagination } from 'crm-design-system/components/Pagination';
-import { LIST_HEADER_CELL_CLASS } from 'crm-design-system/constants/list-table';
+} from '@ss-products/crm-design-system/components/FloatingActionBar';
+import { ListPaginationFooter } from '@ss-products/crm-design-system/components/ListPaginationFooter';
+import { PageSizeSelector } from '@ss-products/crm-design-system/components/PageSizeSelector';
+import { Pagination } from '@ss-products/crm-design-system/components/Pagination';
+import { LIST_HEADER_CELL_CLASS } from '@ss-products/crm-design-system/constants/list-table';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const STATUS_OPTIONS = [
@@ -348,7 +348,7 @@ export function FloatingActionBarDoc() {
       <DocSection title="규칙">
         <RuleList
           items={[
-            "기본 export 입니다: import FloatingActionBar, { FloatingActionButton } from 'crm-design-system/components/FloatingActionBar'.",
+            "기본 export 입니다: import FloatingActionBar, { FloatingActionButton } from '@ss-products/crm-design-system/components/FloatingActionBar'.",
             '"선택 취소" 는 컴포넌트가 항상 맨 앞에 넣습니다. children 에는 행동 버튼만 둡니다.',
             '되돌릴 수 없는 행동은 variant="danger" 로 맨 끝에 두고, 앞 버튼들과 FloatingActionDivider 로 나눕니다.',
             '현재 실제 화면에서 쓰는 곳은 없습니다. 새 목록 화면은 ListToolbar 의 bulk 자리에 BulkSelectionBar 를 먼저 씁니다.',

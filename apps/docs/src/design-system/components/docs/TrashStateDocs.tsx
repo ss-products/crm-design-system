@@ -2,9 +2,9 @@
 
 import { useState } from 'react';
 import { MessagesSquare, Trash2 } from 'lucide-react';
-import { Button } from 'crm-design-system/components/Button';
-import { TrashTitleBadge } from 'crm-design-system/components/TrashTitleBadge';
-import { TrashTabButton, TrashViewNotice } from 'crm-design-system/components/TrashView';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { TrashTitleBadge } from '@ss-products/crm-design-system/components/TrashTitleBadge';
+import { TrashTabButton, TrashViewNotice } from '@ss-products/crm-design-system/components/TrashView';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 export function TrashViewDoc() {

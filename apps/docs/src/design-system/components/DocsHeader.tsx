@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Badge } from 'crm-design-system/components/Badge';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
 import { DESIGN_SYSTEM_VERSION } from '../constants/doc-nav';
 
 /** 문서 사이트 상단바 — 이름과 버전만 둡니다(높이는 --app-top). */

@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { CategorySelect } from 'crm-design-system/components/CategorySelect';
-import { FileUploader } from 'crm-design-system/components/FileUploader';
-import { Field, FileInput, TextInput } from 'crm-design-system/components/FormField';
-import { FormTabs } from 'crm-design-system/components/FormTabs';
-import { ImageUploader } from 'crm-design-system/components/ImageUploader';
-import { Tabs } from 'crm-design-system/components/Tabs';
+import { CategorySelect } from '@ss-products/crm-design-system/components/CategorySelect';
+import { FileUploader } from '@ss-products/crm-design-system/components/FileUploader';
+import { Field, FileInput, TextInput } from '@ss-products/crm-design-system/components/FormField';
+import { FormTabs } from '@ss-products/crm-design-system/components/FormTabs';
+import { ImageUploader } from '@ss-products/crm-design-system/components/ImageUploader';
+import { Tabs } from '@ss-products/crm-design-system/components/Tabs';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 /** 문서 미리보기 전용 — 없는 버킷이라 실제 업로드되지 않습니다. */

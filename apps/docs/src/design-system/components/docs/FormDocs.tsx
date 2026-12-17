@@ -1,14 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import { Checkbox } from 'crm-design-system/components/Checkbox';
-import { GroupedMultiSelectPanel } from 'crm-design-system/components/GroupedMultiSelectPanel';
-import { CustomSelect } from 'crm-design-system/components/CustomSelect';
-import FilterSelect from 'crm-design-system/components/FilterSelect';
-import { Radio } from 'crm-design-system/components/Radio';
-import { SearchInput } from 'crm-design-system/components/SearchInput';
-import { Toggle } from 'crm-design-system/components/Toggle';
-import { RequiredMark } from 'crm-design-system/components/RequiredMark';
+import { Checkbox } from '@ss-products/crm-design-system/components/Checkbox';
+import { GroupedMultiSelectPanel } from '@ss-products/crm-design-system/components/GroupedMultiSelectPanel';
+import { CustomSelect } from '@ss-products/crm-design-system/components/CustomSelect';
+import FilterSelect from '@ss-products/crm-design-system/components/FilterSelect';
+import { Radio } from '@ss-products/crm-design-system/components/Radio';
+import { SearchInput } from '@ss-products/crm-design-system/components/SearchInput';
+import { Toggle } from '@ss-products/crm-design-system/components/Toggle';
+import { RequiredMark } from '@ss-products/crm-design-system/components/RequiredMark';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const INPUT_CLASS =

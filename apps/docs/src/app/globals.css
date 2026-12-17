@@ -1,8 +1,8 @@
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
 @import 'tailwindcss';
-@import 'crm-design-system/styles/tokens.css';
-@import 'crm-design-system/styles/base.css';
-@source '../../node_modules/crm-design-system';
+@import '@ss-products/crm-design-system/styles/tokens.css';
+@import '@ss-products/crm-design-system/styles/base.css';
+@source '../../node_modules/@ss-products/crm-design-system';
 
 :root {
   --background: #ffffff;

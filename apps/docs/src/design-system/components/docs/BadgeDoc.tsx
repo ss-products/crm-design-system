@@ -1,6 +1,6 @@
 'use client';
 
-import { Badge } from 'crm-design-system/components/Badge';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const TONES = [

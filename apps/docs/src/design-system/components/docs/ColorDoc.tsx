@@ -1,6 +1,6 @@
 'use client';
 
-import { Badge } from 'crm-design-system/components/Badge';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
 import { COLOR_FAMILIES } from '../../constants/color-palettes';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 import { ColorScale } from './ColorScale';

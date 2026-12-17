@@ -1,9 +1,9 @@
 'use client';
 
 import { useState } from 'react';
-import { BulkValueChangeModal } from 'crm-design-system/components/BulkValueChangeModal';
-import { Button } from 'crm-design-system/components/Button';
-import { ExcelDownloadDialog } from 'crm-design-system/components/ExcelDownloadDialog';
+import { BulkValueChangeModal } from '@ss-products/crm-design-system/components/BulkValueChangeModal';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { ExcelDownloadDialog } from '@ss-products/crm-design-system/components/ExcelDownloadDialog';
 import {
   DocHeader,
   DocSection,

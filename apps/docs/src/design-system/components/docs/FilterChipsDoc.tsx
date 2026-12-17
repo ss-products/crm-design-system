@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { FilterChips } from 'crm-design-system/components/FilterChips';
+import { FilterChips } from '@ss-products/crm-design-system/components/FilterChips';
 import {
   DocHeader,
   DocSection,

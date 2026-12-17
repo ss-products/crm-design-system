@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { ExpandableListItem } from 'crm-design-system/components/history/ExpandableListItem';
+import { ExpandableListItem } from '@ss-products/crm-design-system/components/history/ExpandableListItem';
 import {
   SegmentedFilter,
   SortToggle,
   type SortOrder,
-} from 'crm-design-system/components/history/SegmentedFilter';
+} from '@ss-products/crm-design-system/components/history/SegmentedFilter';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const chip = (label: string) => (

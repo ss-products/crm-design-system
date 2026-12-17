@@ -1,14 +1,14 @@
 'use client';
 
 import { PanelRightClose, PanelRightOpen, RotateCw } from 'lucide-react';
-import { AiIcon } from 'crm-design-system/components/AiIcon';
-import { AiSuggestCard } from 'crm-design-system/components/AiSuggestCard';
+import { AiIcon } from '@ss-products/crm-design-system/components/AiIcon';
+import { AiSuggestCard } from '@ss-products/crm-design-system/components/AiSuggestCard';
 import {
   AI_PANEL_BG_CLASS,
   AiPanelCollapseButton,
   AiPanelHeader,
   AiPanelRail,
-} from 'crm-design-system/components/ai-panel/AiPanel';
+} from '@ss-products/crm-design-system/components/ai-panel/AiPanel';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 /** AI 아이콘 · AI 추천 카드 — AI 가 무언가를 제안하는 자리의 공용 규격입니다. */

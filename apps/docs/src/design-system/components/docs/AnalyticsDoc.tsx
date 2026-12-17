@@ -6,9 +6,9 @@ import {
   AnalyticsLegend,
   AnalyticsRow,
   StatTile,
-} from 'crm-design-system/components/analytics/AnalyticsCard';
-import { BarList } from 'crm-design-system/components/analytics/AnalyticsCharts';
-import { AnalyticsLineChart } from 'crm-design-system/components/analytics/AnalyticsLineChart';
+} from '@ss-products/crm-design-system/components/analytics/AnalyticsCard';
+import { BarList } from '@ss-products/crm-design-system/components/analytics/AnalyticsCharts';
+import { AnalyticsLineChart } from '@ss-products/crm-design-system/components/analytics/AnalyticsLineChart';
 import {
   DocHeader,
   DocSection,

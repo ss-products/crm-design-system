@@ -2,23 +2,23 @@
 
 import { useState } from 'react';
 import { GraduationCap } from 'lucide-react';
-import { Badge } from 'crm-design-system/components/Badge';
-import { Button } from 'crm-design-system/components/Button';
-import { ListSummaryBar } from 'crm-design-system/components/ListSummaryBar';
+import { Badge } from '@ss-products/crm-design-system/components/Badge';
+import { Button } from '@ss-products/crm-design-system/components/Button';
+import { ListSummaryBar } from '@ss-products/crm-design-system/components/ListSummaryBar';
 import {
   ListTable,
   ListTableEmptyRow,
   ListTableSkeletonRow,
-} from 'crm-design-system/components/ListTable';
-import { ListToolbar } from 'crm-design-system/components/ListToolbar';
-import { Pagination } from 'crm-design-system/components/Pagination';
-import { SearchInput } from 'crm-design-system/components/SearchInput';
+} from '@ss-products/crm-design-system/components/ListTable';
+import { ListToolbar } from '@ss-products/crm-design-system/components/ListToolbar';
+import { Pagination } from '@ss-products/crm-design-system/components/Pagination';
+import { SearchInput } from '@ss-products/crm-design-system/components/SearchInput';
 import {
   LIST_BODY_CELL_CLASS,
   LIST_HEADER_CELL_CLASS,
   LIST_ROW_BORDER_CLASS,
   LIST_ROW_HOVER_CLASS,
-} from 'crm-design-system/constants/list-table';
+} from '@ss-products/crm-design-system/constants/list-table';
 import { DocHeader, DocSection, Preview, RuleList } from '../DocPage';
 
 const SAMPLE_ROWS = [
