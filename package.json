@@ -8,7 +8,7 @@
     "typecheck": "pnpm -r typecheck",
     "changeset": "changeset",
     "version-packages": "changeset version",
-    "release": "changeset tag && git push --follow-tags"
+    "release": "git tag v$(node -p \"require('./packages/ui/package.json').version\") && git push origin main --tags"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0"
